@@ -7,14 +7,14 @@
 
 :root {
   /* Colour */
-  --color-bg:        #FAFAF9;
-  --color-surface:   #FFFFFF;
-  --color-ink:       #1C1C1E;
-  --color-muted:     #8E8E93;
-  --color-line:      #E5E5EA;
-  --color-accent:    #0A84FF;
-  --color-accent-2:  #30D158;
-  --color-accent-3:  #FF9F0A;
+  --color-bg:        #FAF8F5;
+  --color-surface:   #FFFDFA;
+  --color-ink:       #1F1B18;
+  --color-muted:     #786D61;
+  --color-line:      #EAE3DA;
+  --color-accent:    #1D6B45;
+  --color-accent-2:  #7FA45C;
+  --color-accent-3:  #D4883C;
 
   /* Type */
   --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
@@ -38,5 +38,5 @@
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 24px;
-  --shadow:    0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.06);
+  --shadow:    0 1px 2px rgba(74,56,38,.05), 0 8px 24px rgba(74,56,38,.07);
 }
